@@ -95,10 +95,15 @@ body::before{
   width:170px;
   height:170px;
   border-radius:50%;
-  border:16px solid #1dd3e0;
   display:flex;
   justify-content:center;
   align-items:center;
+  background: conic-gradient(
+    #1dd3e0 0deg,
+    #1dd3e0 var(--progress, 0deg),
+    rgba(0,0,0,0.2) var(--progress, 0deg)
+  );
+  transition: background 0.3s ease;
 }
 
 /* play pause button */
@@ -111,4 +116,34 @@ body::before{
   color:white;
   font-size:28px;
   cursor:pointer;
+}
+
+/* settings dropdowns */
+.settings{
+  margin-bottom:20px;
+  display:flex;
+  justify-content:center;
+  gap:18px;
+  flex-wrap:wrap;
+}
+
+.settings label{
+  display:flex;
+  align-items:center;
+  gap:8px;
+  color:white;
+  font-size:14px;
+}
+
+.settings select{
+  padding:6px 10px;
+  border-radius:8px;
+  border:1px solid rgba(255,255,255,0.35);
+  background:rgba(255,255,255,0.12);
+  color:white;
+}
+
+.settings select:focus{
+  outline:none;
+  border-color:#1dd3e0;
 }

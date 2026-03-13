@@ -6,25 +6,52 @@
     <title>Document</title>
     <link rel="stylesheet" href="style.css" />
 </head>
-</head>
 <body>
     <div class="container">
 
     <div class="controls">
-        <button id="start">Start</button>
-        <button id="stop">Stop</button>
+        <button id="work">Work</button>
+        <button id="break">Break</button>
         <button id="reset">Reset</button>
+    </div>
+
+    <div class="settings">
+        <label>
+            Work:
+            <select id="work-duration">
+                <option value="15">15 min</option>
+                <option value="25" selected>25 min</option>
+                <option value="30">30 min</option>
+                <option value="45">45 min</option>
+            </select>
+        </label>
+        <label>
+            Short Break:
+            <select id="break-duration">
+                <option value="5">5 min</option>
+                <option value="10" selected>10 min</option>
+                <option value="15">15 min</option>
+            </select>
+        </label>
+        <label>
+            Long Break:
+            <select id="long-break-duration">
+                <option value="15">15 min</option>
+                <option value="20" selected>20 min</option>
+                <option value="30">30 min</option>
+            </select>
+        </label>
     </div>
 
     <div class="timer-card">
 
         <div class="timer-info">
-        <p class="label">Timer</p>
+        <p class="label" id="session-label">Work</p>
         <h1 id="time">00:00:00</h1>
         </div>
 
         <div class="circle-wrapper">
-        <div class="circle">
+        <div class="circle" id="progressCircle">
             <button id="toggle">▶</button>
         </div>
         </div>
@@ -33,6 +60,5 @@
 
     </div>
     <script src="script.js"></script>
-    </div>
 </body>
 </html>
