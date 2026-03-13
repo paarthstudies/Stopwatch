@@ -4,7 +4,7 @@ body{
   display:flex;
   justify-content:center;
   align-items:center;
-  background:url('background.jpg') center/cover fixed;
+  background:url('background.png') center/cover fixed;
   background-color:#e9eaed;
   font-family:Arial, Helvetica, sans-serif;
   position:relative;

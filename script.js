@@ -9,10 +9,12 @@ let interval = null;
 function updateTimer() {
   seconds++;
 
-  const mins = Math.floor(seconds / 60);
+  const hours = Math.floor(seconds / 3600);
+  const mins = Math.floor((seconds % 3600) / 60);
   const secs = seconds % 60;
 
   const formattedTime =
+    String(hours).padStart(2, "0") + ":" +
     String(mins).padStart(2, "0") + ":" +
     String(secs).padStart(2, "0");
 
@@ -34,7 +36,7 @@ resetBtn.addEventListener("click", () => {
   clearInterval(interval);
   interval = null;
   seconds = 0;
-  timeEl.textContent = "00:00";
+  timeEl.textContent = "00:00:00";
 });
 
 const toggleBtn = document.getElementById("toggle");
