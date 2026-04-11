@@ -1,0 +1,44 @@
+/* main card */
+.timer-card{
+  width:720px;
+  height:260px;
+  background:black;
+  border-radius:50px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:40px;
+  box-shadow:0 20px 40px rgba(0,0,0,0.2);
+}
+
+/* timer text */
+.timer-info{
+  color:white;
+}
+
+/* circular control area */
+.circle-wrapper{
+  width:260px;
+  height:260px;
+  background:#204f66;
+  border-radius:35px;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+/* circular progress ring */
+.circle{
+  width:170px;
+  height:170px;
+  border-radius:50%;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background: conic-gradient(
+    #1dd3e0 0deg,
+    #1dd3e0 var(--progress, 0deg),
+    rgba(0,0,0,0.2) var(--progress, 0deg)
+  );
+  transition: background 0.3s ease;
+}
